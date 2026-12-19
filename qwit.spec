@@ -1,6 +1,6 @@
 Name: qwit
 Version: 0.10
-Release: 3
+Release: 4
 Epoch: 1
 URL: https://code.google.com/p/qwit/
 Summary: Simple Qt4-based client for Twitter
